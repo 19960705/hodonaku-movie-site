@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>AccessDenied</Code><Message>User: arn:aws:iam::082626699031:user/natalie-s3-akamai is not authorized to perform: s3:ListBucket on resource: "arn:aws:s3:::natalie-cdn-source" because no identity-based policy allows the s3:ListBucket action</Message><RequestId>5EZVX25M6S1M3J0X</RequestId><HostId>kWIxZN2kX7GdH7XAQx/EEamf5h5VYW3QZKFsOwJMuBnDDBMrdojk7U029vaXuOygKquh9yRAmUqBpJ4huh4lwI4ZI2YALCkz</HostId></Error>
